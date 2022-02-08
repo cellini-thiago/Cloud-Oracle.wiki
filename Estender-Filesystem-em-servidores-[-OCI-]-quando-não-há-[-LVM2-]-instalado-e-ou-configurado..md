@@ -90,4 +90,12 @@ The filesystem on /dev/sdb1 is now 1610612224 (4k) blocks long.</code></pre>
 /dev/sdb1      ext4      6.0T  1.3T  4.5T  22% /u02/trails</code></pre>
 * **FILESYSTEM ESTENDIDO PARA 6TB.**
 
+> SEGUE ABAIXO LINKS PARA MAIORES DUVIDAS:
+
+**After the volume is provisioned, you need to run the following rescan commands.**
+* [https://docs.cloud.oracle.com/Content/Block/Tasks/rescanningdisk.htm](https://docs.cloud.oracle.com/Content/Block/Tasks/rescanningdisk.htm)
+
+**After you've run the volume rescan commands, you need to extend the partition for the volume resize to take effect.**
+* [https://docs.oracle.com/pt-br/iaas/Content/Block/Tasks/extendingblockpartition.htm](https://docs.oracle.com/pt-br/iaas/Content/Block/Tasks/extendingblockpartition.htm)
+
 ##### Done!
