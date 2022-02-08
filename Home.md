@@ -1,6 +1,6 @@
 ### Welcome to the Oracle_Linux_Procedimentos wiki!
 
-> **Bem vindo ao meu **Wiki**! Segue abaixo procedimentos relacionados ao [ **ORACLE-LINUX** ]**
+> **Welcome to my **Wiki**! Below are procedures related to [ **ORACLE-LINUX** ]**
 
 * **[ ORACLE-LINUX ]**
 
